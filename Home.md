@@ -1,18 +1,11 @@
-# Welcome to the aks-hci wiki!
+# Welcome to the AKS enabled by Arc Wiki
 
-What is AKS-HCI? 
-Azure Kubernetes Service on Azure Stack HCI is an on-premises implementation of Azure Kubernetes Service (AKS), which automates running containerized applications at scale. Azure Kubernetes Service is now in preview on Azure Stack HCI, making it quicker to get started hosting Linux and Windows containers in your datacenter.
-To learn more check out our [documentation](https://aka.ms/aks-hci/documentation).
+Azure Kubernetes Service (AKS) enabled by Azure Arc is a managed Kubernetes service that you can use to deploy and manage containerized applications on-premises, in datacenters, or at edge locations such as retail stores or manufacturing plants. See [What is AKS enabled by Arc?](https://learn.microsoft.com/azure/aks/hybrid/aks-overview) for more information.
 
-Signing up for Public Preview 
-To sign up for the public preview click [this link](https://aka.ms/aks-hci/evaluate).
+To learn more about the Azure adaptive cloud check out this [blog post](https://azure.microsoft.com/blog/advancing-hybrid-cloud-to-adaptive-cloud-with-azure/).
 
-Reporting an issue 
-If you encounter an issues please use the issue form after clicking the new issue button on [this page](https://aka.ms/aks-hci/issues).
+## Blogs and Announcements
 
-How do I make a product suggestion? 
-If you find something is missing or have a feature request please use the feature request form after clicking the new issue button on [this page](https://aka.ms/aks-hci/issues).
-
-Is there a roadmap for AKS-HCI? 
-Check out the roadmap [here](https://aka.ms/aks-hci/roadmap).
-
+* [Sneak peek at new Azure edge infrastructure at Hannover Messe 2024](https://techcommunity.microsoft.com/t5/azure-stack-blog/sneak-peek-at-new-azure-edge-infrastructure-at-hannover-messe/ba-p/4120256)
+* [AKS enabled by Azure Arc is now available on Azure Stack HCI 23H2](https://techcommunity.microsoft.com/t5/azure-stack-blog/aks-enabled-by-azure-arc-is-now-available-on-azure-stack-hci/ba-p/4045648)
+* [Azure Stack HCI version 23H2 is generally available](https://techcommunity.microsoft.com/t5/azure-stack-blog/azure-stack-hci-version-23h2-is-generally-available/ba-p/4046110)
