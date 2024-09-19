@@ -34,10 +34,18 @@ To learn more about the Azure adaptive cloud check out this [blog post](https://
 
 ## Github Repos
 
+### Product Repos
+
 | Github | Description |
 |-|-|
-| [Azure/AKSArc](https://github.com/Azure/AKSArc) |  This Repo |
-| [Microsoft/AKS-Arc-Apps](https://github.com/microsoft/AKS-Arc-Apps) |  Sample Apps and scripts |
-| [Azure/AKS-Edge](https://github.com/Azure/AKS-Edge) |  Repo for AKS Edge Essentials product |
-| [Azure/AKS-Edge-Labs](https://github.com/Azure/AKS-Edge-Labs) |  Repo for AKS Edge Essentials sample apps and labs |
-| [Azure/iotedge-eflow](https://github.com/Azure/iotedge-eflow) |  Repo for EFLOW product |
+| [Azure/AKSArc](https://github.com/Azure/AKSArc) | This Repo |
+| [Azure/AKS-Edge](https://github.com/Azure/AKS-Edge) | Repo for AKS Edge Essentials product |
+| [Azure/iotedge-eflow](https://github.com/Azure/iotedge-eflow) | Repo for EFLOW product |
+
+### Kubernetes Workloads / Samples
+
+| Github | Description |
+|-|-|
+| [Azure/AML-Kubernetes](https://github.com/Azure/AML-Kubernetes) | Azure Machine Learning |
+| [Azure/AKS-Edge-Labs](https://github.com/Azure/AKS-Edge-Labs) | Repo for AKS Edge Essentials sample apps and labs |
+| [Microsoft/AKS-Arc-Apps](https://github.com/microsoft/AKS-Arc-Apps) | Sample Apps and scripts |
