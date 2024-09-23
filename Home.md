@@ -19,7 +19,7 @@ To learn more about the Azure adaptive cloud check out this [blog post](https://
 |-|-|
 | May | *Blog* : [Achieving Distributed High Availability: Stack HCI and AKS Hybrid](https://techcommunity.microsoft.com/t5/azure-architecture-blog/achieving-distributed-high-availability-stack-hci-and-aks-hybrid/ba-p/3820279) |
 | March | **GA** : [Bring all your workloads to the edge with AKS Edge Essentials. Now Generally Available!](https://techcommunity.microsoft.com/t5/internet-of-things-blog/bring-all-your-workloads-to-the-edge-with-aks-edge-essentials/ba-p/3765162) <br/> *Blog* :  [Announcing the 3-year retirement of Windows Server 2019 on Azure Kubernetes Service and AKS hybrid](https://techcommunity.microsoft.com/t5/containers/announcing-the-3-year-retirement-of-windows-server-2019-on-azure/ba-p/3777341) <br/> *Blog* : [How do AKS and AKS on Azure Stack HCI compare?](https://techcommunity.microsoft.com/t5/azure-arc-blog/how-do-aks-and-aks-on-azure-stack-hci-compare/ba-p/3761670)|
-| Feb | **GA** : [AKS enabled by Azure Arc is now available on Azure Stack HCI 23H2](https://techcommunity.microsoft.com/t5/azure-stack-blog/aks-enabled-by-azure-arc-is-now-available-on-azure-stack-hci/ba-p/4045648) <br/> [Azure Stack HCI version 23H2 is generally available](https://techcommunity.microsoft.com/t5/azure-stack-blog/azure-stack-hci-version-23h2-is-generally-available/ba-p/4046110)|
+| Feb | **GA** : [AKS enabled by Azure Arc is now available on Azure Stack HCI 23H2](https://techcommunity.microsoft.com/t5/azure-stack-blog/aks-enabled-by-azure-arc-is-now-available-on-azure-stack-hci/ba-p/4045648) |
 
 ### 2021
 
@@ -41,6 +41,7 @@ To learn more about the Azure adaptive cloud check out this [blog post](https://
 | [Azure/AKSArc](https://github.com/Azure/AKSArc) | This Repo |
 | [Azure/AKS-Edge](https://github.com/Azure/AKS-Edge) | Repo for AKS Edge Essentials product |
 | [Azure/iotedge-eflow](https://github.com/Azure/iotedge-eflow) | Repo for EFLOW product |
+| [Azure/aks-engine-azurestack](https://github.com/Azure/aks-engine-azurestack) | Repo for AKS Engine in Azure Stack Hub |
 
 ### Kubernetes Workloads / Samples
 
