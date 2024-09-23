@@ -28,9 +28,10 @@ To learn more about the Azure adaptive cloud check out this [blog post](https://
 | June | **GA** : [Announcing the GA of Azure IoT Edge for Linux on Windows](https://techcommunity.microsoft.com/t5/internet-of-things-blog/announcing-the-ga-of-azure-iot-edge-for-linux-on-windows/ba-p/2477508) |
 | May | **GA** : [Azure Kubernetes Service on Azure Stack HCI now Generally Available](https://techcommunity.microsoft.com/t5/azure-stack-blog/azure-kubernetes-service-on-azure-stack-hci-now-generally/ba-p/2382390) |
 
-## Videos
+## Videos and Tutorials
 
 * [Azure Arc Jumpstart Videos on AKS Edge Essentials](https://aka.ms/AKSEEVideos)
+* [Video Indexer Jumpstart](https://arcjumpstart.com/azure_arc_jumpstart/azure_edge_iot_ops/aks_edge_essentials_single_vi)
 
 ## Github Repos
 
@@ -47,6 +48,7 @@ To learn more about the Azure adaptive cloud check out this [blog post](https://
 
 | Github | Description |
 |-|-|
+| [Azure-Samples/azure-video-indexer-samples](https://github.com/Azure-Samples/azure-video-indexer-samples/blob/master/VideoIndexerEnabledByArc/aks/readme.md) |Azure Video Indexer as Arc Extension |
 | [Azure/AML-Kubernetes](https://github.com/Azure/AML-Kubernetes) | Azure Machine Learning |
 | [Azure/AKS-Edge-Labs](https://github.com/Azure/AKS-Edge-Labs) | Repo for AKS Edge Essentials sample apps and labs |
 | [Microsoft/AKS-Arc-Apps](https://github.com/microsoft/AKS-Arc-Apps) | Sample Apps and scripts |
