@@ -6,10 +6,13 @@ To learn more about the Azure adaptive cloud check out this [blog post](https://
 
 ## Blogs and Announcements
 
+See [Microsoft Tech Community - Azure Arc Blogs](https://techcommunity.microsoft.com/tag/azure%20arc?nodeId=board%3AAzureArcBlog) for complete list of relevant articles.
+
 ### 2024
 
 | Month | News |
 |-|-|
+| Nov | *Blog* : [Speed Innovation with Arc-enabled Kubernetes Applications](https://techcommunity.microsoft.com/blog/azurearcblog/speed-innovation-with-arc-enabled-kubernetes-applications/4298658) <br/> *Blog* : [AKS Arc - Optimized for AI Workloads](https://techcommunity.microsoft.com/blog/azurearcblog/aks-arc---optimized-for-ai-workloads/4292435) <br/>*Blog* : [Introducing Azure Local, cloud inftastructure for distributed locations enabled by Azure Arc](https://techcommunity.microsoft.com/blog/azurearcblog/introducing-azure-local-cloud-infrastructure-for-distributed-locations-enabled-b/4296017) <br/>*(Note: Azure Local pricing includes AKS enabled by Arc)*<br/> *Video* : [Azure Local with lost cost hardware](https://youtu.be/yxlAfS9mh2E)|
 | July | *Blog* : [Comparing feature sets for AKS enabled by Azure Arc deployment options](https://techcommunity.microsoft.com/t5/azure-arc-blog/comparing-feature-sets-for-aks-enabled-by-azure-arc-deployment/ba-p/4188163)|
 | April  | *Blog* :  [Sneak peek at new Azure edge infrastructure at Hannover Messe 2024](https://techcommunity.microsoft.com/t5/azure-stack-blog/sneak-peek-at-new-azure-edge-infrastructure-at-hannover-messe/ba-p/4120256)|
 
